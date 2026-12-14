@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="alternate" hreflang="en" href="en/projet3.html">
     <title>Site Vitrine Flory Animation - Nicolas Lyfoung</title>
-    <meta name="description" content="Création d'un site vitrine pour un particulier afin d'augmenter sa visibilité en ligne.">
+    <meta name="description" content="Site vitrine bilingue de Flory Animation, compagnie de spectacles de magie et de bulles de savon, refait avec Astro.">
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/modern.css">
@@ -60,21 +60,26 @@
 
             <div class="project-meta">
                     <span class="project-date">
-                        <i class="far fa-calendar"></i> 2025
+                        <i class="far fa-calendar"></i> 2025 – 2026
                     </span>
                 <span class="project-type">
                         <i class="fas fa-globe"></i> Site Web
                     </span>
                 <span class="project-duration">
-                        <i class="far fa-clock"></i> 2 mois
+                        <i class="fas fa-rotate"></i> Refonte en 2026
                     </span>
             </div>
 
             <p class="project-intro">
-                Création d'un site vitrine professionnel pour un particulier spécialisé dans l'animation
-                d'événements. Le projet avait pour objectif d'augmenter sa visibilité en ligne et de
-                présenter ses services de manière attractive et professionnelle.
+                Site vitrine de Flory Animation, une compagnie familiale de spectacles de magie,
+                de jonglerie et de bulles de savon. Après une première version en 2025, j'ai refait
+                le site avec Astro : il est maintenant bilingue et permet de demander un devis ou
+                de laisser un avis directement en ligne.
             </p>
+
+            <a href="https://floryanimation.com" class="btn btn-primary" target="_blank" rel="noopener" data-cursor="Visiter">
+                <i class="fas fa-arrow-up-right-from-square"></i> Voir le site en ligne
+            </a>
         </div>
     </div>
 </section>
@@ -87,52 +92,64 @@
             <div class="project-main animate-on-scroll">
                 <!-- Gallery -->
                 <div class="project-gallery">
-                    <img src="img/projet1.png" alt="Aperçu du site Flory Animation" class="project-screenshot">
+                    <img src="img/flory-accueil.jpg" alt="Page d'accueil du site Flory Animation" class="project-screenshot">
+                </div>
+                <div class="project-gallery-grid">
+                    <div class="project-gallery">
+                        <img src="img/flory-prestations.jpg" alt="Page des prestations du site Flory Animation" class="project-screenshot" loading="lazy">
+                    </div>
+                    <div class="project-gallery">
+                        <img src="img/flory-devis.jpg" alt="Formulaire de demande de devis du site Flory Animation" class="project-screenshot" loading="lazy">
+                    </div>
                 </div>
 
                 <!-- Description -->
                 <div class="project-section">
                     <h2>Vue d'ensemble</h2>
                     <p>
-                        Ce projet a été réalisé pour un professionnel de l'animation d'événements souhaitant
-                        développer sa présence en ligne. L'objectif principal était de créer un site vitrine
-                        moderne, attractif et optimisé pour le référencement naturel (SEO) afin d'attirer
-                        de nouveaux clients.
+                        Flory Animation propose des spectacles de magie et de bulles de savon pour les enfants,
+                        les familles, les entreprises et les mariages, partout en France et à l'international.
+                        La première version du site, réalisée en 2025 en HTML, CSS et JavaScript, avait pour
+                        but de donner à la compagnie une présence en ligne et de présenter ses spectacles.
                     </p>
                     <p>
-                        Le développement s'est concentré sur trois aspects essentiels : une interface utilisateur
-                        intuitive et responsive, une présentation claire des services proposés, et une optimisation
-                        pour les moteurs de recherche afin de maximiser la visibilité en ligne du client.
+                        En 2026, j'ai entièrement refait le site avec le framework Astro. L'objectif : toucher
+                        aussi une clientèle étrangère avec une version anglaise, présenter toutes les prestations
+                        en détail et transformer les visites en demandes de devis.
                     </p>
                 </div>
 
                 <!-- Features -->
                 <div class="project-section">
-                    <h2>Fonctionnalités principales</h2>
+                    <h2>Ce qu'apporte la refonte</h2>
                     <ul class="feature-list">
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Design responsive adapté à tous les appareils
+                            Site généré avec Astro : des pages HTML statiques, rapides à charger
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Galerie photos interactive des événements
+                            Version anglaise complète, reliée à la version française (hreflang, sitemap bilingue)
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Formulaire de contact avec validation
+                            Page Prestations : spectacles, ateliers, déambulation, formules mariage et infos pratiques
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Page de présentation des services détaillés
+                            Formulaire de demande de devis guidé : prestation, date, lieu, public, intérieur ou extérieur
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Optimisation SEO pour améliorer le référencement
+                            Formulaire pour laisser un avis après un spectacle
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Animations et transitions fluides
+                            Boutons d'appel et de devis toujours à portée de main
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Mentions légales et politique de confidentialité
                         </li>
                     </ul>
                 </div>
@@ -141,15 +158,15 @@
                 <div class="project-section">
                     <h2>Défis techniques</h2>
                     <p>
-                        Le principal défi était de créer un site performant et léger tout en offrant une
-                        expérience visuelle attractive. J'ai privilégié l'utilisation de technologies web
-                        natives (HTML, CSS, JavaScript) pour garantir des temps de chargement rapides et
-                        une maintenance facilitée.
+                        Le site n'a pas de serveur à maintenir : les formulaires de devis et d'avis passent par
+                        le service Web3Forms, avec un champ piège contre les robots. Si l'envoi échoue, le site
+                        ouvre la messagerie du visiteur avec un e-mail déjà rempli, pour ne perdre aucune demande.
                     </p>
                     <p>
-                        L'optimisation pour le référencement naturel a nécessité une attention particulière
-                        sur la structure HTML sémantique, les balises meta, et l'optimisation des images
-                        pour améliorer les performances et la visibilité sur les moteurs de recherche.
+                        Pour le référencement, chaque page a ses balises meta et son équivalent dans l'autre langue.
+                        Le site décrit la compagnie aux moteurs de recherche avec des données structurées schema.org,
+                        et fournit un sitemap et un fichier robots.txt. Les polices sont hébergées sur le site
+                        et les images sont optimisées par Astro au moment de la génération.
                     </p>
                 </div>
 
@@ -161,34 +178,34 @@
                         <div class="competency-card">
                             <h3><i class="fas fa-code"></i> Réaliser un développement d'application</h3>
                             <ul>
-                                <li>Développement HTML5/CSS3 moderne</li>
-                                <li>JavaScript vanilla pour les interactions</li>
-                                <li>Respect des standards du web</li>
+                                <li>Migration d'un site statique vers Astro</li>
+                                <li>Composants et mise en page réutilisables</li>
+                                <li>Formulaires connectés à un service externe</li>
                             </ul>
                         </div>
 
                         <div class="competency-card">
                             <h3><i class="fas fa-tachometer-alt"></i> Optimiser des applications</h3>
                             <ul>
-                                <li>Optimisation des performances web</li>
-                                <li>Compression et optimisation d'images</li>
-                                <li>Amélioration du référencement SEO</li>
+                                <li>Pages statiques et peu de JavaScript</li>
+                                <li>Images et polices optimisées</li>
+                                <li>SEO multilingue et données structurées</li>
                             </ul>
                         </div>
 
                         <div class="competency-card">
                             <h3><i class="fas fa-palette"></i> Créer une interface utilisateur</h3>
                             <ul>
-                                <li>Design responsive mobile-first</li>
-                                <li>Création d'une identité visuelle</li>
-                                <li>UX/UI optimisée pour la conversion</li>
+                                <li>Design responsive dans l'univers de la compagnie</li>
+                                <li>Parcours pensé pour la demande de devis</li>
+                                <li>Navigation avec menu déroulant des prestations</li>
                             </ul>
                         </div>
 
                         <div class="competency-card">
                             <h3><i class="fas fa-project-diagram"></i> Conduire un projet</h3>
                             <ul>
-                                <li>Gestion des besoins client</li>
+                                <li>Faire évoluer un site déjà en ligne</li>
                                 <li>Planning et livraison des fonctionnalités</li>
                                 <li>Gestion des versions avec Git</li>
                             </ul>
@@ -199,7 +216,7 @@
                             <ul>
                                 <li>Communication régulière avec le client</li>
                                 <li>Recueil et analyse des besoins</li>
-                                <li>Formation à la maintenance du site</li>
+                                <li>Rédaction et traduction des contenus</li>
                             </ul>
                         </div>
                     </div>
@@ -212,12 +229,14 @@
                 <div class="sidebar-section">
                     <h3>Technologies utilisées</h3>
                     <div class="tech-stack">
+                        <span class="tech-badge">Astro</span>
                         <span class="tech-badge">HTML5</span>
                         <span class="tech-badge">CSS3</span>
                         <span class="tech-badge">JavaScript</span>
-                        <span class="tech-badge">Git</span>
-                        <span class="tech-badge">Responsive Design</span>
+                        <span class="tech-badge">Web3Forms</span>
+                        <span class="tech-badge">Cloudflare</span>
                         <span class="tech-badge">SEO</span>
+                        <span class="tech-badge">Git</span>
                     </div>
                 </div>
 
@@ -226,8 +245,8 @@
                 <div class="sidebar-section">
                     <h3>Contexte</h3>
                     <p class="team-info">
-                        Projet réalisé en freelance pour un professionnel de l'animation
-                        d'événements souhaitant développer sa visibilité en ligne.
+                        Projet réalisé en freelance pour Flory Animation, compagnie familiale de spectacles
+                        de magie et de bulles de savon. Première version en 2025, refonte en 2026.
                     </p>
                 </div>
 
@@ -235,10 +254,10 @@
                 <div class="sidebar-section">
                     <h3>Points clés</h3>
                     <ul class="key-points">
-                        <li>Gestion complète d'un projet client</li>
-                        <li>Optimisation SEO efficace</li>
-                        <li>Design moderne et responsive</li>
-                        <li>Performance et accessibilité</li>
+                        <li>Site en ligne, utilisé par un vrai client</li>
+                        <li>Bilingue français / anglais</li>
+                        <li>Devis et avis en ligne</li>
+                        <li>SEO et performance</li>
                     </ul>
                 </div>
             </aside>

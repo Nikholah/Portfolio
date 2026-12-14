@@ -104,6 +104,14 @@
 
 .project-gallery:hover .project-screenshot { scale: 1.03; }
 
+.project-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+.project-hero-content .btn { margin-top: var(--space-lg); }
+
 .project-section,
 .sidebar-section {
   background: var(--surface);
@@ -402,6 +410,7 @@
   .project-intro { font-size: var(--text-lg); }
   .project-section { padding: var(--space-md); }
   .competency-grid { grid-template-columns: 1fr; }
+  .project-gallery-grid { grid-template-columns: 1fr; }
   .project-sidebar { grid-template-columns: 1fr; }
   .nav-projects { flex-direction: column; }
   .nav-project { max-width: 100%; }

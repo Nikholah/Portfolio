@@ -13,7 +13,7 @@ Portfolio/
 ├── index.html                      # Landing page: hero, about, education, projects, skills, passions
 ├── contact.html                    # Contact form page (mailto)
 ├── portfolio-dapprentissage.html   # Learning portfolio / competency evidence (not linked in the navbar)
-├── projet1.html, projet3.html, projet4.html  # Project detail pages (there is no projet2.html)
+├── projet1.html … projet4.html   # Project detail pages (projet2 = PeopleSpheres work-study)
 ├── css/
 │   ├── variables.css               # Design tokens (imported by modern.css)
 │   ├── modern.css                  # Base, shared components, home page sections
@@ -70,7 +70,7 @@ One IIFE with an `init*` function per feature; each returns early when its eleme
 - The footer year is injected by JS.
 
 ### English version (`en/`)
-- `en/index.html`, `en/contact.html`, `en/projet1|3|4.html` are **generated** from the French pages by `node tools/make-en.js .` — never edit them by hand.
+- `en/index.html`, `en/contact.html`, `en/projet1|2|3|4.html` are **generated** from the French pages by `node tools/make-en.js .` — never edit them by hand.
 - The script translates with the `pairs` table (exact French text → English, whitespace-insensitive), rewrites asset paths to `../`, sets `lang="en"`, and adds the FR/EN switch (`.lang-switch` in the navbar) plus `hreflang` links to both versions.
 - After changing French text, add or update the matching pair, rerun the script, and check its output: `[non trouvé]` = a pair no longer matches, `[reste FR]` = French text left untranslated.
 - `portfolio-dapprentissage.html` has no English version.

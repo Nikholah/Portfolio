@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="alternate" hreflang="en" href="en/projet2.html">
+    <title>Alternance PeopleSpheres - Nicolas Lyfoung</title>
+    <meta name="description" content="Alternance de Nicolas Lyfoung chez PeopleSpheres : développeur junior R&amp;D sur l'API Laravel et le back-office d'une plateforme RH.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/modern.css">
+    <link rel="stylesheet" href="css/project.css">
+
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="navbar-container">
+        <a href="index.html" class="navbar-brand">
+            <i class="fas fa-code"></i>
+            Nicolas L.
+        </a>
+
+        <ul class="navbar-menu">
+            <li><a href="index.html#about" class="navbar-link">Alternance</a></li>
+            <li><a href="index.html#education" class="navbar-link">Formation</a></li>
+            <li><a href="index.html#projects" class="navbar-link">Projets</a></li>
+            <li><a href="index.html#skills" class="navbar-link">Compétences</a></li>
+            <li><a href="index.html#passions" class="navbar-link">Passions</a></li>
+            <li><a href="contact.html" class="navbar-link">Contact</a></li>
+            <li><a href="en/projet2.html" class="navbar-link lang-switch" lang="en" hreflang="en" aria-label="English version">EN</a></li>
+            <li>
+                <a href="pdf/cv.pdf" class="btn btn-primary" target="_blank">
+                    <i class="fas fa-download"></i> CV
+                </a>
+            </li>
+        </ul>
+
+        <button class="mobile-menu-toggle">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </button>
+    </div>
+</nav>
+
+<!-- Project Hero -->
+<section class="project-hero">
+    <div class="container">
+        <div class="project-hero-content animate-on-scroll">
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Retour aux projets
+            </a>
+
+            <h1 class="project-hero-title">Alternance - PeopleSpheres</h1>
+
+            <div class="project-meta">
+                <span class="project-date">
+                    <i class="far fa-calendar"></i> Depuis octobre 2026
+                </span>
+                <span class="project-type">
+                    <i class="fas fa-server"></i> Développement back-end
+                </span>
+                <span class="project-duration">
+                    <i class="far fa-clock"></i> 10 mois
+                </span>
+            </div>
+
+            <p class="project-intro">
+                Développeur junior R&amp;D en alternance chez PeopleSpheres, éditeur d'une plateforme RH en ligne.
+                Je travaille sur l'API Laravel et le back-office du produit, au sein d'une équipe Scrum :
+                corrections de bugs, nouvelles fonctionnalités et nettoyage du code.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Project Content -->
+<section class="project-content-section">
+    <div class="container">
+        <div class="project-layout">
+            <!-- Main Content -->
+            <div class="project-main animate-on-scroll">
+                <!-- Description -->
+                <div class="project-section">
+                    <h2>Vue d'ensemble</h2>
+                    <p>
+                        Depuis le 26 octobre 2026, je fais partie de l'équipe R&amp;D de PeopleSpheres, en parallèle
+                        de ma troisième année de BUT Informatique. Je travaille sur un vrai produit utilisé par des
+                        entreprises clientes, avec une base de code déjà importante que j'ai dû apprendre à connaître.
+                    </p>
+                    <p>
+                        Mon travail est organisé en tickets Jira, planifiés en sprints. Chaque modification passe par
+                        plusieurs environnements avant d'arriver chez les clients : test par l'équipe QA, puis
+                        préproduction, puis production.
+                    </p>
+                </div>
+
+                <!-- Features -->
+                <div class="project-section">
+                    <h2>Missions principales</h2>
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Journal d'activité : savoir qui a modifié quoi dans la configuration
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Correction de failles de sécurité dans l'API
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Fiabilisation de l'export / import de configuration entre environnements
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Corrections de bugs signalés par les clients et l'équipe QA
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Suppression de code, de pages et de permissions devenus inutiles
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h2>Le journal d'activité</h2>
+                    <p>
+                        Ma plus grosse fonctionnalité. Les administrateurs voulaient savoir qui avait modifié la
+                        configuration de leur plateforme, et quand. J'ai ajouté l'enregistrement de l'activité sur
+                        de nombreux objets : paramètres globaux, widgets, pages, modèles de page, actualités et
+                        centre de délégation.
+                    </p>
+                    <p>
+                        J'ai ensuite retravaillé la page qui affiche ce journal, côté API et côté back-office :
+                        nouvelle interface, export CSV, activations et désactivations enregistrées comme des actions
+                        à part entière, et affichage du vrai nom de la personne à la place d'un compte générique.
+                    </p>
+                </div>
+
+                <div class="project-section">
+                    <h2>Sécurité et fiabilité de l'API</h2>
+                    <p>
+                        J'ai corrigé plusieurs failles de sécurité dans l'API, liées à des contrôles d'accès
+                        manquants et à une requête SQL construite à partir de données envoyées par l'utilisateur.
+                        J'ai aussi renforcé la validation des données reçues, pour que l'API refuse les valeurs
+                        invalides au lieu de planter avec une erreur 500.
+                    </p>
+                    <p>
+                        Autre exemple : une recherche d'utilisateurs contenant « % » ou « _ » renvoyait toute la
+                        liste, car ces caractères ont un sens spécial en SQL. Je les échappe maintenant avant
+                        d'interroger PostgreSQL.
+                    </p>
+                </div>
+
+                <div class="project-section">
+                    <h2>Export / import de configuration</h2>
+                    <p>
+                        Le back-office permet d'exporter la configuration d'un client (ses champs, leurs règles)
+                        pour l'importer ailleurs, par exemple d'un environnement de test vers la production.
+                        J'ai corrigé plusieurs cas où cet outil se trompait : des sous-champs recréés comme des
+                        champs indépendants, un import qui refusait son propre export, des messages d'erreur
+                        tronqués ou peu clairs pour l'utilisateur.
+                    </p>
+                </div>
+
+                <!-- Competencies -->
+                <div class="project-section">
+                    <h2>Compétences développées</h2>
+
+                    <div class="competency-grid">
+                        <div class="competency-card">
+                            <h3><i class="fas fa-code"></i> Réaliser un développement d'application</h3>
+                            <ul>
+                                <li>Développement d'une API avec Laravel</li>
+                                <li>Fonctionnalités complètes, de l'API au back-office</li>
+                                <li>Documentation de l'API avec Swagger</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-tachometer-alt"></i> Optimiser des applications</h3>
+                            <ul>
+                                <li>Recherche de la cause d'un bug dans un code existant</li>
+                                <li>Nettoyage et suppression de code mort</li>
+                                <li>Correction de failles de sécurité</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-server"></i> Administrer des systèmes</h3>
+                            <ul>
+                                <li>Environnement de développement sous Docker</li>
+                                <li>Déploiement en QA, préproduction et production</li>
+                                <li>Authentification avec Keycloak</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-database"></i> Gérer des données</h3>
+                            <ul>
+                                <li>Requêtes et migrations PostgreSQL</li>
+                                <li>Vues matérialisées PostgreSQL</li>
+                                <li>Export / import de données de configuration</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-project-diagram"></i> Conduire un projet</h3>
+                            <ul>
+                                <li>Travail en sprints avec la méthode Scrum</li>
+                                <li>Suivi des tickets dans Jira</li>
+                                <li>Gestion des versions avec Git</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-users"></i> Travailler dans une équipe informatique</h3>
+                            <ul>
+                                <li>Intégration dans une équipe R&amp;D</li>
+                                <li>Échanges avec l'équipe QA</li>
+                                <li>Rituels Scrum avec toute l'équipe</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="project-sidebar animate-on-scroll">
+                <!-- Tech Stack -->
+                <div class="sidebar-section">
+                    <h3>Technologies utilisées</h3>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Laravel</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">Docker</span>
+                        <span class="tech-badge">Keycloak</span>
+                        <span class="tech-badge">Swagger</span>
+                        <span class="tech-badge">Jira</span>
+                        <span class="tech-badge">Git</span>
+                    </div>
+                </div>
+
+                <!-- Team -->
+                <div class="sidebar-section">
+                    <h3>Contexte</h3>
+                    <p class="team-info">
+                        Alternance de 10 mois chez PeopleSpheres, commencée le 26 octobre 2026, en parallèle
+                        de ma troisième année de BUT Informatique à l'IUT de Montpellier.
+                    </p>
+                </div>
+
+                <!-- Key Learnings -->
+                <div class="sidebar-section">
+                    <h3>Points clés</h3>
+                    <ul class="key-points">
+                        <li>Plus de 35 tickets terminés en moins de deux mois</li>
+                        <li>Un produit utilisé par de vrais clients</li>
+                        <li>Une fonctionnalité livrée de bout en bout</li>
+                        <li>Sécurité et qualité du code</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- Navigation Projects -->
+<section class="project-navigation">
+    <div class="container">
+        <div class="nav-projects">
+            <a href="projet1.html" class="nav-project next">
+                <span class="nav-label">Projet suivant</span>
+                <span class="nav-title">Infrastructure Docker<i class="fas fa-arrow-right"></i></span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <p>&copy; 2024 Nicolas Lyfoung. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="https://github.com/Nikholah" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/nicolas-lyfoung/" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:nicolaslyf@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="alternate" hreflang="fr" href="../projet2.html">
+    <title>PeopleSpheres work-study - Nicolas Lyfoung</title>
+    <meta name="description" content="Nicolas Lyfoung's work-study at PeopleSpheres: junior R&amp;D developer on the Laravel API and back office of an HR platform.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/modern.css">
+    <link rel="stylesheet" href="../css/project.css">
+
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="navbar-container">
+        <a href="index.html" class="navbar-brand">
+            <i class="fas fa-code"></i>
+            Nicolas L.
+        </a>
+
+        <ul class="navbar-menu">
+            <li><a href="index.html#about" class="navbar-link">Work-study</a></li>
+            <li><a href="index.html#education" class="navbar-link">Education</a></li>
+            <li><a href="index.html#projects" class="navbar-link">Projects</a></li>
+            <li><a href="index.html#skills" class="navbar-link">Skills</a></li>
+            <li><a href="index.html#passions" class="navbar-link">Passions</a></li>
+            <li><a href="contact.html" class="navbar-link">Contact</a></li>
+            <li><a href="../projet2.html" class="navbar-link lang-switch" lang="fr" hreflang="fr" aria-label="Version française">FR</a></li>
+            <li>
+                <a href="../pdf/cv.pdf" class="btn btn-primary" target="_blank">
+                    <i class="fas fa-download"></i> CV
+                </a>
+            </li>
+        </ul>
+
+        <button class="mobile-menu-toggle">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </button>
+    </div>
+</nav>
+
+<!-- Project Hero -->
+<section class="project-hero">
+    <div class="container">
+        <div class="project-hero-content animate-on-scroll">
+            <a href="index.html#projects" class="back-link">
+                <i class="fas fa-arrow-left"></i> Back to projects
+            </a>
+
+            <h1 class="project-hero-title">Work-study - PeopleSpheres</h1>
+
+            <div class="project-meta">
+                <span class="project-date">
+                    <i class="far fa-calendar"></i> Since October 2026
+                </span>
+                <span class="project-type">
+                    <i class="fas fa-server"></i> Back-end development
+                </span>
+                <span class="project-duration">
+                    <i class="far fa-clock"></i> 10 months
+                </span>
+            </div>
+
+            <p class="project-intro">
+                Junior R&amp;D developer on a work-study contract at PeopleSpheres, the company behind an online HR platform. I work on the product's Laravel API and back office, in a Scrum team: bug fixes, new features and code cleanup.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Project Content -->
+<section class="project-content-section">
+    <div class="container">
+        <div class="project-layout">
+            <!-- Main Content -->
+            <div class="project-main animate-on-scroll">
+                <!-- Description -->
+                <div class="project-section">
+                    <h2>Overview</h2>
+                    <p>
+                        Since 26 October 2026, I have been part of the PeopleSpheres R&amp;D team, alongside the third year of my computer science degree. I work on a real product used by client companies, with a large existing codebase I had to learn my way around.
+                    </p>
+                    <p>
+                        My work is organised as Jira tickets planned in sprints. Every change goes through several environments before reaching clients: testing by the QA team, then pre-production, then production.
+                    </p>
+                </div>
+
+                <!-- Features -->
+                <div class="project-section">
+                    <h2>Main tasks</h2>
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Activity log: knowing who changed what in the configuration
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Fixing security flaws in the API
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Making configuration export / import between environments reliable
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Fixing bugs reported by clients and the QA team
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Removing code, pages and permissions that were no longer used
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="project-section">
+                    <h2>The activity log</h2>
+                    <p>
+                        My biggest feature. Administrators wanted to know who had changed their platform's configuration, and when. I added activity logging to many objects: global settings, widgets, pages, page templates, news and the delegation centre.
+                    </p>
+                    <p>
+                        I then reworked the page that displays this log, on both the API and the back office: a new interface, CSV export, activations and deactivations recorded as actions of their own, and the person's real name shown instead of a generic account.
+                    </p>
+                </div>
+
+                <div class="project-section">
+                    <h2>API security and reliability</h2>
+                    <p>
+                        I fixed several security flaws in the API, caused by missing access checks and by an SQL query built from user-supplied data. I also strengthened input validation, so the API rejects invalid values instead of crashing with a 500 error.
+                    </p>
+                    <p>
+                        Another example: searching for users with "%" or "_" returned the whole list, because these characters have a special meaning in SQL. They are now escaped before querying PostgreSQL.
+                    </p>
+                </div>
+
+                <div class="project-section">
+                    <h2>Configuration export / import</h2>
+                    <p>
+                        The back office can export a client's configuration (its fields and their rules) and import it elsewhere, for example from a test environment to production. I fixed several cases where this tool went wrong: subfields recreated as standalone fields, an import that rejected its own export, and error messages that were cut off or unclear to the user.
+                    </p>
+                </div>
+
+                <!-- Competencies -->
+                <div class="project-section">
+                    <h2>Skills developed</h2>
+
+                    <div class="competency-grid">
+                        <div class="competency-card">
+                            <h3><i class="fas fa-code"></i> Building an application</h3>
+                            <ul>
+                                <li>Building an API with Laravel</li>
+                                <li>Complete features, from the API to the back office</li>
+                                <li>API documentation with Swagger</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-tachometer-alt"></i> Optimising applications</h3>
+                            <ul>
+                                <li>Tracking down the cause of a bug in existing code</li>
+                                <li>Cleaning up and removing dead code</li>
+                                <li>Fixing security flaws</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-server"></i> Administering systems</h3>
+                            <ul>
+                                <li>Docker-based development environment</li>
+                                <li>Deployment to QA, pre-production and production</li>
+                                <li>Authentication with Keycloak</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-database"></i> Managing data</h3>
+                            <ul>
+                                <li>PostgreSQL queries and migrations</li>
+                                <li>PostgreSQL materialised views</li>
+                                <li>Exporting / importing configuration data</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-project-diagram"></i> Leading a project</h3>
+                            <ul>
+                                <li>Working in sprints with Scrum</li>
+                                <li>Tracking tickets in Jira</li>
+                                <li>Version control with Git</li>
+                            </ul>
+                        </div>
+
+                        <div class="competency-card">
+                            <h3><i class="fas fa-users"></i> Working in an IT team</h3>
+                            <ul>
+                                <li>Joining an R&amp;D team</li>
+                                <li>Working with the QA team</li>
+                                <li>Scrum ceremonies with the whole team</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="project-sidebar animate-on-scroll">
+                <!-- Tech Stack -->
+                <div class="sidebar-section">
+                    <h3>Technologies used</h3>
+                    <div class="tech-stack">
+                        <span class="tech-badge">Laravel</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                        <span class="tech-badge">Docker</span>
+                        <span class="tech-badge">Keycloak</span>
+                        <span class="tech-badge">Swagger</span>
+                        <span class="tech-badge">Jira</span>
+                        <span class="tech-badge">Git</span>
+                    </div>
+                </div>
+
+                <!-- Team -->
+                <div class="sidebar-section">
+                    <h3>Context</h3>
+                    <p class="team-info">
+                        A 10-month work-study contract at PeopleSpheres, which started on 26 October 2026, alongside the third year of my computer science degree at the IUT of Montpellier.
+                    </p>
+                </div>
+
+                <!-- Key Learnings -->
+                <div class="sidebar-section">
+                    <h3>Key takeaways</h3>
+                    <ul class="key-points">
+                        <li>More than 35 tickets completed in under two months</li>
+                        <li>A product used by real clients</li>
+                        <li>A feature delivered end to end</li>
+                        <li>Security and code quality</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- Navigation Projects -->
+<section class="project-navigation">
+    <div class="container">
+        <div class="nav-projects">
+            <a href="projet1.html" class="nav-project next">
+                <span class="nav-label">Next project</span>
+                <span class="nav-title">Docker Infrastructure<i class="fas fa-arrow-right"></i></span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <p>&copy; 2024 Nicolas Lyfoung. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/Nikholah" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/nicolas-lyfoung/" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:nicolaslyf@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

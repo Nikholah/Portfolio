@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="alternate" hreflang="fr" href="../projet3.html">
     <title>Flory Animation Showcase Website - Nicolas Lyfoung</title>
-    <meta name="description" content="Building a showcase website for a self-employed professional to increase their online visibility.">
+    <meta name="description" content="Bilingual showcase website for Flory Animation, a magic and soap bubble show company, rebuilt with Astro.">
 
     <!-- CSS -->
     <link rel="stylesheet" href="../css/modern.css">
@@ -60,19 +60,23 @@
 
             <div class="project-meta">
                     <span class="project-date">
-                        <i class="far fa-calendar"></i> 2025
+                        <i class="far fa-calendar"></i> 2025 – 2026
                     </span>
                 <span class="project-type">
                         <i class="fas fa-globe"></i> Website
                     </span>
                 <span class="project-duration">
-                        <i class="far fa-clock"></i> 2 months
+                        <i class="fas fa-rotate"></i> Rebuilt in 2026
                     </span>
             </div>
 
             <p class="project-intro">
-                Building a professional showcase website for a self-employed event entertainer. The project aimed to increase their online visibility and present their services in an attractive, professional way.
+                Showcase website for Flory Animation, a family company putting on magic, juggling and soap bubble shows. After a first version in 2025, I rebuilt the site with Astro: it is now bilingual and lets visitors request a quote or leave a review online.
             </p>
+
+            <a href="https://floryanimation.com" class="btn btn-primary" target="_blank" rel="noopener" data-cursor="Visit">
+                <i class="fas fa-arrow-up-right-from-square"></i> Visit the live site
+            </a>
         </div>
     </div>
 </section>
@@ -85,47 +89,59 @@
             <div class="project-main animate-on-scroll">
                 <!-- Gallery -->
                 <div class="project-gallery">
-                    <img src="../img/projet1.png" alt="Preview of the Flory Animation website" class="project-screenshot">
+                    <img src="../img/flory-accueil.jpg" alt="Home page of the Flory Animation website" class="project-screenshot">
+                </div>
+                <div class="project-gallery-grid">
+                    <div class="project-gallery">
+                        <img src="../img/flory-prestations.jpg" alt="Shows page of the Flory Animation website" class="project-screenshot" loading="lazy">
+                    </div>
+                    <div class="project-gallery">
+                        <img src="../img/flory-devis.jpg" alt="Quote request form of the Flory Animation website" class="project-screenshot" loading="lazy">
+                    </div>
                 </div>
 
                 <!-- Description -->
                 <div class="project-section">
                     <h2>Overview</h2>
                     <p>
-                        This project was built for an event entertainment professional who wanted to grow their online presence. The main goal was to create a modern, attractive showcase website optimised for search engines (SEO) in order to attract new clients.
+                        Flory Animation puts on magic and soap bubble shows for children, families, companies and weddings, across France and abroad. The first version of the site, built in 2025 with HTML, CSS and JavaScript, aimed to give the company an online presence and showcase its shows.
                     </p>
                     <p>
-                        Development focused on three essential aspects: an intuitive, responsive user interface, a clear presentation of the services offered, and search engine optimisation to maximise the client's online visibility.
+                        In 2026, I rebuilt the whole site with the Astro framework. The goals: reach foreign clients with an English version, present every show in detail, and turn visits into quote requests.
                     </p>
                 </div>
 
                 <!-- Features -->
                 <div class="project-section">
-                    <h2>Key features</h2>
+                    <h2>What the rebuild brings</h2>
                     <ul class="feature-list">
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Responsive design for every device
+                            Site generated with Astro: static HTML pages that load fast
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Interactive photo gallery of events
+                            Full English version, linked to the French one (hreflang, bilingual sitemap)
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Contact form with validation
+                            Shows page: shows, workshops, roaming acts, wedding packages and practical information
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Detailed services page
+                            Guided quote request form: show, date, place, audience, indoors or outdoors
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            SEO optimisation to improve search ranking
+                            Form to leave a review after a show
                         </li>
                         <li>
                             <i class="fas fa-check-circle"></i>
-                            Smooth animations and transitions
+                            Call and quote buttons always within reach
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Legal notice and privacy policy
                         </li>
                     </ul>
                 </div>
@@ -134,10 +150,10 @@
                 <div class="project-section">
                     <h2>Technical challenges</h2>
                     <p>
-                        The main challenge was to build a fast, lightweight site while still offering an attractive visual experience. I chose native web technologies (HTML, CSS, JavaScript) to guarantee quick loading times and easy maintenance.
+                        The site has no server to maintain: the quote and review forms go through the Web3Forms service, with a honeypot field against bots. If sending fails, the site opens the visitor's email app with a pre-filled message, so no request is lost.
                     </p>
                     <p>
-                        Search engine optimisation required particular attention to semantic HTML structure, meta tags and image optimisation, to improve both performance and visibility on search engines.
+                        For SEO, every page has its own meta tags and its counterpart in the other language. The site describes the company to search engines with schema.org structured data, and provides a sitemap and a robots.txt file. Fonts are self-hosted and images are optimised by Astro at build time.
                     </p>
                 </div>
 
@@ -149,34 +165,34 @@
                         <div class="competency-card">
                             <h3><i class="fas fa-code"></i> Building an application</h3>
                             <ul>
-                                <li>Modern HTML5/CSS3 development</li>
-                                <li>Vanilla JavaScript for interactions</li>
-                                <li>Compliance with web standards</li>
+                                <li>Migrating a static site to Astro</li>
+                                <li>Reusable components and layouts</li>
+                                <li>Forms connected to an external service</li>
                             </ul>
                         </div>
 
                         <div class="competency-card">
                             <h3><i class="fas fa-tachometer-alt"></i> Optimising applications</h3>
                             <ul>
-                                <li>Web performance optimisation</li>
-                                <li>Image compression and optimisation</li>
-                                <li>Improved SEO ranking</li>
+                                <li>Static pages with little JavaScript</li>
+                                <li>Optimised images and fonts</li>
+                                <li>Multilingual SEO and structured data</li>
                             </ul>
                         </div>
 
                         <div class="competency-card">
                             <h3><i class="fas fa-palette"></i> Designing a user interface</h3>
                             <ul>
-                                <li>Mobile-first responsive design</li>
-                                <li>Creating a visual identity</li>
-                                <li>UX/UI optimised for conversion</li>
+                                <li>Responsive design in the company's own style</li>
+                                <li>User journey built around the quote request</li>
+                                <li>Navigation with a shows drop-down menu</li>
                             </ul>
                         </div>
 
                         <div class="competency-card">
                             <h3><i class="fas fa-project-diagram"></i> Leading a project</h3>
                             <ul>
-                                <li>Managing client requirements</li>
+                                <li>Evolving a site that is already live</li>
                                 <li>Planning and delivering features</li>
                                 <li>Version control with Git</li>
                             </ul>
@@ -187,7 +203,7 @@
                             <ul>
                                 <li>Regular communication with the client</li>
                                 <li>Gathering and analysing requirements</li>
-                                <li>Training on site maintenance</li>
+                                <li>Writing and translating content</li>
                             </ul>
                         </div>
                     </div>
@@ -200,12 +216,14 @@
                 <div class="sidebar-section">
                     <h3>Technologies used</h3>
                     <div class="tech-stack">
+                        <span class="tech-badge">Astro</span>
                         <span class="tech-badge">HTML5</span>
                         <span class="tech-badge">CSS3</span>
                         <span class="tech-badge">JavaScript</span>
-                        <span class="tech-badge">Git</span>
-                        <span class="tech-badge">Responsive Design</span>
+                        <span class="tech-badge">Web3Forms</span>
+                        <span class="tech-badge">Cloudflare</span>
                         <span class="tech-badge">SEO</span>
+                        <span class="tech-badge">Git</span>
                     </div>
                 </div>
 
@@ -214,7 +232,7 @@
                 <div class="sidebar-section">
                     <h3>Context</h3>
                     <p class="team-info">
-                        A freelance project for an event entertainment professional who wanted to grow their online visibility.
+                        A freelance project for Flory Animation, a family company putting on magic and soap bubble shows. First version in 2025, rebuilt in 2026.
                     </p>
                 </div>
 
@@ -222,10 +240,10 @@
                 <div class="sidebar-section">
                     <h3>Key takeaways</h3>
                     <ul class="key-points">
-                        <li>End-to-end management of a client project</li>
-                        <li>Effective SEO optimisation</li>
-                        <li>Modern, responsive design</li>
-                        <li>Performance and accessibility</li>
+                        <li>A live site used by a real client</li>
+                        <li>Bilingual French / English</li>
+                        <li>Online quotes and reviews</li>
+                        <li>SEO and performance</li>
                     </ul>
                 </div>
             </aside>
